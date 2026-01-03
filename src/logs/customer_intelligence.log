@@ -1,0 +1,798 @@
+2026-01-03 11:05:29,447 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 11:05:29,450 INFO Agent Agent starting task
+2026-01-03 11:05:29,450 INFO   Estimated description tokens: 85
+2026-01-03 11:05:33,519 INFO   Agent Agent completed. Estimated output tokens: 261
+2026-01-03 11:05:33,520 INFO Agent Agent starting task
+2026-01-03 11:05:33,522 INFO   Estimated description tokens: 85
+2026-01-03 11:05:38,027 INFO   Agent Agent completed. Estimated output tokens: 104
+2026-01-03 11:05:38,029 INFO Agent Agent starting task
+2026-01-03 11:05:38,030 INFO   Estimated description tokens: 85
+2026-01-03 11:05:42,111 INFO   Agent Agent completed. Estimated output tokens: 105
+2026-01-03 11:05:42,112 INFO Agent Agent starting task
+2026-01-03 11:05:42,112 INFO   Estimated description tokens: 85
+2026-01-03 11:05:45,766 INFO   Agent Agent completed. Estimated output tokens: 277
+2026-01-03 11:05:45,769 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 11:05:45,791 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 11:05:45,791 INFO Agent Agent starting task
+2026-01-03 11:05:45,791 INFO   Estimated description tokens: 85
+2026-01-03 11:05:50,205 INFO   Agent Agent completed. Estimated output tokens: 726
+2026-01-03 11:05:50,206 INFO Agent Agent starting task
+2026-01-03 11:05:50,206 INFO   Estimated description tokens: 85
+2026-01-03 11:05:54,659 INFO   Agent Agent completed. Estimated output tokens: 938
+2026-01-03 11:05:54,659 INFO Agent Agent starting task
+2026-01-03 11:05:54,659 INFO   Estimated description tokens: 85
+2026-01-03 11:05:59,301 INFO   Agent Agent completed. Estimated output tokens: 612
+2026-01-03 11:05:59,303 INFO Agent Agent starting task
+2026-01-03 11:05:59,303 INFO   Estimated description tokens: 85
+2026-01-03 11:06:03,547 INFO   Agent Agent completed. Estimated output tokens: 103
+2026-01-03 11:06:03,558 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 11:27:16,705 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 11:27:16,705 INFO Agent Agent starting task
+2026-01-03 11:27:16,705 INFO   Estimated description tokens: 85
+2026-01-03 11:27:17,276 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:27:17,279 INFO Agent Agent starting task
+2026-01-03 11:27:17,280 INFO   Estimated description tokens: 85
+2026-01-03 11:27:17,588 INFO   Agent Agent completed. Estimated output tokens: 57
+2026-01-03 11:27:17,596 INFO Agent Agent starting task
+2026-01-03 11:27:17,596 INFO   Estimated description tokens: 85
+2026-01-03 11:27:18,092 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 11:27:18,095 INFO Agent Agent starting task
+2026-01-03 11:27:18,095 INFO   Estimated description tokens: 85
+2026-01-03 11:27:18,598 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:27:18,600 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 11:27:18,727 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 11:27:18,727 INFO Agent Agent starting task
+2026-01-03 11:27:18,727 INFO   Estimated description tokens: 90
+2026-01-03 11:27:19,323 INFO   Agent Agent completed. Estimated output tokens: 53
+2026-01-03 11:27:19,323 INFO Agent Agent starting task
+2026-01-03 11:27:19,323 INFO   Estimated description tokens: 90
+2026-01-03 11:27:19,676 INFO   Agent Agent completed. Estimated output tokens: 61
+2026-01-03 11:27:19,681 INFO Agent Agent starting task
+2026-01-03 11:27:19,683 INFO   Estimated description tokens: 90
+2026-01-03 11:27:20,346 INFO   Agent Agent completed. Estimated output tokens: 183
+2026-01-03 11:27:20,349 INFO Agent Agent starting task
+2026-01-03 11:27:20,349 INFO   Estimated description tokens: 90
+2026-01-03 11:27:20,755 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:27:20,758 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 11:27:20,865 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 11:27:20,865 INFO Agent Agent starting task
+2026-01-03 11:27:20,865 INFO   Estimated description tokens: 90
+2026-01-03 11:27:21,369 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:27:21,369 INFO Agent Agent starting task
+2026-01-03 11:27:21,369 INFO   Estimated description tokens: 90
+2026-01-03 11:27:21,780 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:27:21,781 INFO Agent Agent starting task
+2026-01-03 11:27:21,781 INFO   Estimated description tokens: 90
+2026-01-03 11:27:25,262 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:27:25,262 INFO Agent Agent starting task
+2026-01-03 11:27:25,262 INFO   Estimated description tokens: 90
+2026-01-03 11:27:28,948 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 11:27:28,948 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 11:27:29,077 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 11:27:29,078 INFO Agent Agent starting task
+2026-01-03 11:27:29,078 INFO   Estimated description tokens: 85
+2026-01-03 11:27:32,834 INFO   Agent Agent completed. Estimated output tokens: 42
+2026-01-03 11:27:32,843 INFO Agent Agent starting task
+2026-01-03 11:27:32,843 INFO   Estimated description tokens: 85
+2026-01-03 11:27:37,445 INFO   Agent Agent completed. Estimated output tokens: 58
+2026-01-03 11:27:37,448 INFO Agent Agent starting task
+2026-01-03 11:27:37,448 INFO   Estimated description tokens: 85
+2026-01-03 11:27:41,132 INFO   Agent Agent completed. Estimated output tokens: 146
+2026-01-03 11:27:41,132 INFO Agent Agent starting task
+2026-01-03 11:27:41,132 INFO   Estimated description tokens: 85
+2026-01-03 11:27:44,554 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 11:27:44,562 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 11:27:44,699 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 11:27:44,701 INFO Agent Agent starting task
+2026-01-03 11:27:44,701 INFO   Estimated description tokens: 90
+2026-01-03 11:27:48,506 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:27:48,507 INFO Agent Agent starting task
+2026-01-03 11:27:48,507 INFO   Estimated description tokens: 90
+2026-01-03 11:27:53,005 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:27:53,008 INFO Agent Agent starting task
+2026-01-03 11:27:53,008 INFO   Estimated description tokens: 90
+2026-01-03 11:27:56,442 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:27:56,448 INFO Agent Agent starting task
+2026-01-03 11:27:56,449 INFO   Estimated description tokens: 90
+2026-01-03 11:27:59,878 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 11:27:59,883 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 11:34:41,387 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 11:34:41,387 INFO Agent Agent starting task
+2026-01-03 11:34:41,389 INFO   Estimated description tokens: 85
+2026-01-03 11:34:41,879 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:34:41,880 INFO Agent Agent starting task
+2026-01-03 11:34:41,882 INFO   Estimated description tokens: 85
+2026-01-03 11:34:42,310 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:34:42,310 INFO Agent Agent starting task
+2026-01-03 11:34:42,314 INFO   Estimated description tokens: 85
+2026-01-03 11:34:42,920 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 11:34:42,922 INFO Agent Agent starting task
+2026-01-03 11:34:42,922 INFO   Estimated description tokens: 85
+2026-01-03 11:34:43,316 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:34:43,328 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 11:34:43,379 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 11:34:43,379 INFO Agent Agent starting task
+2026-01-03 11:34:43,379 INFO   Estimated description tokens: 90
+2026-01-03 11:34:43,933 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:34:43,933 INFO Agent Agent starting task
+2026-01-03 11:34:43,933 INFO   Estimated description tokens: 90
+2026-01-03 11:34:44,342 INFO   Agent Agent completed. Estimated output tokens: 61
+2026-01-03 11:34:44,345 INFO Agent Agent starting task
+2026-01-03 11:34:44,347 INFO   Estimated description tokens: 90
+2026-01-03 11:34:44,754 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:34:44,761 INFO Agent Agent starting task
+2026-01-03 11:34:44,762 INFO   Estimated description tokens: 90
+2026-01-03 11:34:45,065 INFO   Agent Agent completed. Estimated output tokens: 69
+2026-01-03 11:34:45,068 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 11:34:45,130 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 11:34:45,130 INFO Agent Agent starting task
+2026-01-03 11:34:45,130 INFO   Estimated description tokens: 90
+2026-01-03 11:34:45,512 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:34:45,512 INFO Agent Agent starting task
+2026-01-03 11:34:45,512 INFO   Estimated description tokens: 90
+2026-01-03 11:34:46,088 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:34:46,088 INFO Agent Agent starting task
+2026-01-03 11:34:46,088 INFO   Estimated description tokens: 90
+2026-01-03 11:34:48,873 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:34:48,875 INFO Agent Agent starting task
+2026-01-03 11:34:48,875 INFO   Estimated description tokens: 90
+2026-01-03 11:34:52,437 INFO   Agent Agent completed. Estimated output tokens: 76
+2026-01-03 11:34:52,444 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 11:34:52,507 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 11:34:52,507 INFO Agent Agent starting task
+2026-01-03 11:34:52,507 INFO   Estimated description tokens: 85
+2026-01-03 11:34:56,253 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 11:34:56,253 INFO Agent Agent starting task
+2026-01-03 11:34:56,256 INFO   Estimated description tokens: 85
+2026-01-03 11:35:00,665 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:35:00,665 INFO Agent Agent starting task
+2026-01-03 11:35:00,665 INFO   Estimated description tokens: 85
+2026-01-03 11:35:04,317 INFO   Agent Agent completed. Estimated output tokens: 151
+2026-01-03 11:35:04,319 INFO Agent Agent starting task
+2026-01-03 11:35:04,320 INFO   Estimated description tokens: 85
+2026-01-03 11:35:08,205 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:35:08,214 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 11:35:08,277 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 11:35:08,279 INFO Agent Agent starting task
+2026-01-03 11:35:08,280 INFO   Estimated description tokens: 90
+2026-01-03 11:35:11,994 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 11:35:11,994 INFO Agent Agent starting task
+2026-01-03 11:35:12,001 INFO   Estimated description tokens: 90
+2026-01-03 11:35:16,502 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:35:16,510 INFO Agent Agent starting task
+2026-01-03 11:35:16,510 INFO   Estimated description tokens: 90
+2026-01-03 11:35:19,994 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:35:19,995 INFO Agent Agent starting task
+2026-01-03 11:35:19,995 INFO   Estimated description tokens: 90
+2026-01-03 11:35:23,458 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 11:35:23,460 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 11:41:37,596 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 11:41:37,596 INFO Agent Agent starting task
+2026-01-03 11:41:37,605 INFO   Estimated description tokens: 85
+2026-01-03 11:41:38,250 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 11:41:38,252 INFO Agent Agent starting task
+2026-01-03 11:41:38,252 INFO   Estimated description tokens: 85
+2026-01-03 11:41:38,556 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:41:38,563 INFO Agent Agent starting task
+2026-01-03 11:41:38,563 INFO   Estimated description tokens: 85
+2026-01-03 11:41:39,057 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 11:41:39,068 INFO Agent Agent starting task
+2026-01-03 11:41:39,068 INFO   Estimated description tokens: 85
+2026-01-03 11:41:39,681 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:41:39,688 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 11:41:39,752 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 11:41:39,753 INFO Agent Agent starting task
+2026-01-03 11:41:39,753 INFO   Estimated description tokens: 90
+2026-01-03 11:41:40,299 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:41:40,300 INFO Agent Agent starting task
+2026-01-03 11:41:40,300 INFO   Estimated description tokens: 90
+2026-01-03 11:41:40,769 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:41:40,770 INFO Agent Agent starting task
+2026-01-03 11:41:40,770 INFO   Estimated description tokens: 90
+2026-01-03 11:41:41,066 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:41:41,066 INFO Agent Agent starting task
+2026-01-03 11:41:41,066 INFO   Estimated description tokens: 90
+2026-01-03 11:41:41,628 INFO   Agent Agent completed. Estimated output tokens: 69
+2026-01-03 11:41:41,633 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 11:41:41,691 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 11:41:41,691 INFO Agent Agent starting task
+2026-01-03 11:41:41,699 INFO   Estimated description tokens: 85
+2026-01-03 11:41:42,241 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:41:42,249 INFO Agent Agent starting task
+2026-01-03 11:41:42,249 INFO   Estimated description tokens: 85
+2026-01-03 11:41:42,649 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:41:42,657 INFO Agent Agent starting task
+2026-01-03 11:41:42,657 INFO   Estimated description tokens: 85
+2026-01-03 11:41:43,129 INFO   Agent Agent completed. Estimated output tokens: 134
+2026-01-03 11:41:43,131 INFO Agent Agent starting task
+2026-01-03 11:41:43,131 INFO   Estimated description tokens: 85
+2026-01-03 11:41:46,847 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 11:41:46,859 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 11:41:46,922 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 11:41:46,922 INFO Agent Agent starting task
+2026-01-03 11:41:46,922 INFO   Estimated description tokens: 90
+2026-01-03 11:41:50,536 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:41:50,542 INFO Agent Agent starting task
+2026-01-03 11:41:50,544 INFO   Estimated description tokens: 90
+2026-01-03 11:41:55,041 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 11:41:55,045 INFO Agent Agent starting task
+2026-01-03 11:41:55,045 INFO   Estimated description tokens: 90
+2026-01-03 11:41:58,526 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 11:41:58,526 INFO Agent Agent starting task
+2026-01-03 11:41:58,528 INFO   Estimated description tokens: 90
+2026-01-03 11:42:02,182 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 11:42:02,189 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 11:42:02,254 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 11:42:02,254 INFO Agent Agent starting task
+2026-01-03 11:42:02,254 INFO   Estimated description tokens: 90
+2026-01-03 11:42:05,919 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 11:42:05,921 INFO Agent Agent starting task
+2026-01-03 11:42:05,921 INFO   Estimated description tokens: 90
+2026-01-03 11:42:10,399 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:42:10,400 INFO Agent Agent starting task
+2026-01-03 11:42:10,400 INFO   Estimated description tokens: 90
+2026-01-03 11:42:13,885 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 11:42:13,885 INFO Agent Agent starting task
+2026-01-03 11:42:13,885 INFO   Estimated description tokens: 90
+2026-01-03 11:42:17,468 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 11:42:17,473 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 11:50:03,687 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 11:50:03,689 INFO Agent Agent starting task
+2026-01-03 11:50:03,690 INFO   Estimated description tokens: 85
+2026-01-03 11:50:04,210 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:50:04,212 INFO Agent Agent starting task
+2026-01-03 11:50:04,212 INFO   Estimated description tokens: 85
+2026-01-03 11:50:06,141 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 11:50:06,149 INFO Agent Agent starting task
+2026-01-03 11:50:06,150 INFO   Estimated description tokens: 85
+2026-01-03 11:50:07,667 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 11:50:07,667 INFO Agent Agent starting task
+2026-01-03 11:50:07,672 INFO   Estimated description tokens: 85
+2026-01-03 11:50:08,003 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:50:08,013 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 11:50:08,110 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 11:50:08,110 INFO Agent Agent starting task
+2026-01-03 11:50:08,110 INFO   Estimated description tokens: 90
+2026-01-03 11:50:08,690 INFO   Agent Agent completed. Estimated output tokens: 53
+2026-01-03 11:50:08,700 INFO Agent Agent starting task
+2026-01-03 11:50:08,703 INFO   Estimated description tokens: 90
+2026-01-03 11:50:09,053 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:50:09,053 INFO Agent Agent starting task
+2026-01-03 11:50:09,053 INFO   Estimated description tokens: 90
+2026-01-03 11:50:09,382 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:50:09,386 INFO Agent Agent starting task
+2026-01-03 11:50:09,387 INFO   Estimated description tokens: 90
+2026-01-03 11:50:12,211 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 11:50:12,211 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 11:50:12,335 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 11:50:12,335 INFO Agent Agent starting task
+2026-01-03 11:50:12,335 INFO   Estimated description tokens: 90
+2026-01-03 11:50:12,809 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:50:12,812 INFO Agent Agent starting task
+2026-01-03 11:50:12,812 INFO   Estimated description tokens: 90
+2026-01-03 11:50:13,212 INFO   Agent Agent completed. Estimated output tokens: 60
+2026-01-03 11:50:13,219 INFO Agent Agent starting task
+2026-01-03 11:50:13,219 INFO   Estimated description tokens: 90
+2026-01-03 11:50:13,622 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:50:13,625 INFO Agent Agent starting task
+2026-01-03 11:50:13,626 INFO   Estimated description tokens: 90
+2026-01-03 11:50:14,032 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 11:50:14,041 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 11:50:14,155 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 11:50:14,155 INFO Agent Agent starting task
+2026-01-03 11:50:14,155 INFO   Estimated description tokens: 85
+2026-01-03 11:50:17,719 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 11:50:17,722 INFO Agent Agent starting task
+2026-01-03 11:50:17,722 INFO   Estimated description tokens: 85
+2026-01-03 11:50:22,246 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 11:50:22,252 INFO Agent Agent starting task
+2026-01-03 11:50:22,252 INFO   Estimated description tokens: 85
+2026-01-03 11:50:25,806 INFO   Agent Agent completed. Estimated output tokens: 144
+2026-01-03 11:50:25,806 INFO Agent Agent starting task
+2026-01-03 11:50:25,806 INFO   Estimated description tokens: 85
+2026-01-03 11:50:29,398 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 11:50:29,402 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 11:50:29,522 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 11:50:29,524 INFO Agent Agent starting task
+2026-01-03 11:50:29,524 INFO   Estimated description tokens: 90
+2026-01-03 11:50:33,085 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 11:50:33,087 INFO Agent Agent starting task
+2026-01-03 11:50:33,089 INFO   Estimated description tokens: 90
+2026-01-03 11:50:37,589 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 11:50:37,592 INFO Agent Agent starting task
+2026-01-03 11:50:37,593 INFO   Estimated description tokens: 90
+2026-01-03 11:50:41,066 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 11:50:41,074 INFO Agent Agent starting task
+2026-01-03 11:50:41,074 INFO   Estimated description tokens: 90
+2026-01-03 11:50:44,550 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 11:50:44,559 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 12:00:23,797 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 12:00:23,797 INFO Agent Agent starting task
+2026-01-03 12:00:23,797 INFO   Estimated description tokens: 85
+2026-01-03 12:00:24,312 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 12:00:24,313 INFO Agent Agent starting task
+2026-01-03 12:00:24,314 INFO   Estimated description tokens: 85
+2026-01-03 12:00:24,594 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 12:00:24,595 INFO Agent Agent starting task
+2026-01-03 12:00:24,595 INFO   Estimated description tokens: 85
+2026-01-03 12:00:24,884 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 12:00:24,885 INFO Agent Agent starting task
+2026-01-03 12:00:24,886 INFO   Estimated description tokens: 85
+2026-01-03 12:00:25,221 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 12:00:25,224 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 12:00:25,253 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 12:00:25,254 INFO Agent Agent starting task
+2026-01-03 12:00:25,254 INFO   Estimated description tokens: 90
+2026-01-03 12:00:25,660 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:00:25,662 INFO Agent Agent starting task
+2026-01-03 12:00:25,663 INFO   Estimated description tokens: 90
+2026-01-03 12:00:25,946 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 12:00:25,947 INFO Agent Agent starting task
+2026-01-03 12:00:25,948 INFO   Estimated description tokens: 90
+2026-01-03 12:00:26,448 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 12:00:26,450 INFO Agent Agent starting task
+2026-01-03 12:00:26,452 INFO   Estimated description tokens: 90
+2026-01-03 12:00:26,921 INFO   Agent Agent completed. Estimated output tokens: 69
+2026-01-03 12:00:26,924 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 12:00:26,957 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 12:00:26,958 INFO Agent Agent starting task
+2026-01-03 12:00:26,958 INFO   Estimated description tokens: 85
+2026-01-03 12:00:28,569 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 12:00:28,571 INFO Agent Agent starting task
+2026-01-03 12:00:28,571 INFO   Estimated description tokens: 85
+2026-01-03 12:00:29,159 INFO   Agent Agent completed. Estimated output tokens: 53
+2026-01-03 12:00:29,161 INFO Agent Agent starting task
+2026-01-03 12:00:29,161 INFO   Estimated description tokens: 85
+2026-01-03 12:00:31,813 INFO   Agent Agent completed. Estimated output tokens: 131
+2026-01-03 12:00:31,815 INFO Agent Agent starting task
+2026-01-03 12:00:31,815 INFO   Estimated description tokens: 85
+2026-01-03 12:00:36,191 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:00:36,194 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 12:00:36,227 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 12:00:36,227 INFO Agent Agent starting task
+2026-01-03 12:00:36,227 INFO   Estimated description tokens: 90
+2026-01-03 12:00:39,731 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 12:00:39,733 INFO Agent Agent starting task
+2026-01-03 12:00:39,733 INFO   Estimated description tokens: 90
+2026-01-03 12:00:44,096 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 12:00:44,098 INFO Agent Agent starting task
+2026-01-03 12:00:44,099 INFO   Estimated description tokens: 90
+2026-01-03 12:00:47,544 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:00:47,546 INFO Agent Agent starting task
+2026-01-03 12:00:47,546 INFO   Estimated description tokens: 90
+2026-01-03 12:00:50,976 INFO   Agent Agent completed. Estimated output tokens: 76
+2026-01-03 12:00:50,978 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 12:00:51,008 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 12:00:51,009 INFO Agent Agent starting task
+2026-01-03 12:00:51,009 INFO   Estimated description tokens: 90
+2026-01-03 12:00:55,460 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 12:00:55,461 INFO Agent Agent starting task
+2026-01-03 12:00:55,462 INFO   Estimated description tokens: 90
+2026-01-03 12:00:58,881 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:00:58,882 INFO Agent Agent starting task
+2026-01-03 12:00:58,882 INFO   Estimated description tokens: 90
+2026-01-03 12:01:03,327 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 12:01:03,330 INFO Agent Agent starting task
+2026-01-03 12:01:03,330 INFO   Estimated description tokens: 90
+2026-01-03 12:01:06,725 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 12:01:06,730 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 12:04:37,726 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 12:04:37,727 INFO Agent Agent starting task
+2026-01-03 12:04:37,727 INFO   Estimated description tokens: 85
+2026-01-03 12:04:39,329 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 12:04:39,330 INFO Agent Agent starting task
+2026-01-03 12:04:39,331 INFO   Estimated description tokens: 85
+2026-01-03 12:04:40,574 INFO   Agent Agent completed. Estimated output tokens: 58
+2026-01-03 12:04:40,575 INFO Agent Agent starting task
+2026-01-03 12:04:40,575 INFO   Estimated description tokens: 85
+2026-01-03 12:04:40,883 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 12:04:40,886 INFO Agent Agent starting task
+2026-01-03 12:04:40,886 INFO   Estimated description tokens: 85
+2026-01-03 12:04:41,282 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 12:04:41,284 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 12:04:41,320 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 12:04:41,320 INFO Agent Agent starting task
+2026-01-03 12:04:41,320 INFO   Estimated description tokens: 90
+2026-01-03 12:04:41,841 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:04:41,854 INFO Agent Agent starting task
+2026-01-03 12:04:41,856 INFO   Estimated description tokens: 90
+2026-01-03 12:04:42,321 INFO   Agent Agent completed. Estimated output tokens: 61
+2026-01-03 12:04:42,329 INFO Agent Agent starting task
+2026-01-03 12:04:42,330 INFO   Estimated description tokens: 90
+2026-01-03 12:04:46,390 INFO   Agent Agent completed. Estimated output tokens: 183
+2026-01-03 12:04:46,391 INFO Agent Agent starting task
+2026-01-03 12:04:46,392 INFO   Estimated description tokens: 90
+2026-01-03 12:04:47,355 INFO   Agent Agent completed. Estimated output tokens: 69
+2026-01-03 12:04:47,394 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 12:04:47,744 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 12:04:47,746 INFO Agent Agent starting task
+2026-01-03 12:04:47,748 INFO   Estimated description tokens: 85
+2026-01-03 12:04:48,328 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 12:04:48,336 INFO Agent Agent starting task
+2026-01-03 12:04:48,341 INFO   Estimated description tokens: 85
+2026-01-03 12:04:48,727 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 12:04:48,733 INFO Agent Agent starting task
+2026-01-03 12:04:48,737 INFO   Estimated description tokens: 85
+2026-01-03 12:04:49,326 INFO   Agent Agent completed. Estimated output tokens: 136
+2026-01-03 12:04:49,333 INFO Agent Agent starting task
+2026-01-03 12:04:49,333 INFO   Estimated description tokens: 85
+2026-01-03 12:04:51,781 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:04:51,783 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 12:04:51,998 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 12:04:52,015 INFO Agent Agent starting task
+2026-01-03 12:04:52,045 INFO   Estimated description tokens: 90
+2026-01-03 12:04:55,784 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 12:04:55,784 INFO Agent Agent starting task
+2026-01-03 12:04:55,784 INFO   Estimated description tokens: 90
+2026-01-03 12:05:00,191 INFO   Agent Agent completed. Estimated output tokens: 60
+2026-01-03 12:05:00,194 INFO Agent Agent starting task
+2026-01-03 12:05:00,195 INFO   Estimated description tokens: 90
+2026-01-03 12:05:04,005 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:05:04,010 INFO Agent Agent starting task
+2026-01-03 12:05:04,011 INFO   Estimated description tokens: 90
+2026-01-03 12:05:07,549 INFO   Agent Agent completed. Estimated output tokens: 76
+2026-01-03 12:05:07,554 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 12:05:07,662 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 12:05:07,664 INFO Agent Agent starting task
+2026-01-03 12:05:07,664 INFO   Estimated description tokens: 90
+2026-01-03 12:05:11,304 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 12:05:11,307 INFO Agent Agent starting task
+2026-01-03 12:05:11,308 INFO   Estimated description tokens: 90
+2026-01-03 12:05:15,752 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 12:05:15,818 INFO Agent Agent starting task
+2026-01-03 12:05:15,824 INFO   Estimated description tokens: 90
+2026-01-03 12:05:19,279 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 12:05:19,285 INFO Agent Agent starting task
+2026-01-03 12:05:19,288 INFO   Estimated description tokens: 90
+2026-01-03 12:05:22,820 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 12:05:22,829 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 15:02:12,864 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 15:02:12,864 INFO Agent Agent starting task
+2026-01-03 15:02:12,864 INFO   Estimated description tokens: 85
+2026-01-03 15:02:14,670 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:02:14,670 INFO Agent Agent starting task
+2026-01-03 15:02:14,670 INFO   Estimated description tokens: 85
+2026-01-03 15:02:16,382 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:02:16,382 INFO Agent Agent starting task
+2026-01-03 15:02:16,382 INFO   Estimated description tokens: 85
+2026-01-03 15:02:16,841 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 15:02:16,841 INFO Agent Agent starting task
+2026-01-03 15:02:16,841 INFO   Estimated description tokens: 85
+2026-01-03 15:02:17,165 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:02:17,165 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 15:02:17,219 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 15:02:17,219 INFO Agent Agent starting task
+2026-01-03 15:02:17,219 INFO   Estimated description tokens: 90
+2026-01-03 15:02:17,740 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:02:17,740 INFO Agent Agent starting task
+2026-01-03 15:02:17,740 INFO   Estimated description tokens: 90
+2026-01-03 15:02:18,160 INFO   Agent Agent completed. Estimated output tokens: 46
+2026-01-03 15:02:18,160 INFO Agent Agent starting task
+2026-01-03 15:02:18,160 INFO   Estimated description tokens: 90
+2026-01-03 15:02:20,890 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:02:20,890 INFO Agent Agent starting task
+2026-01-03 15:02:20,890 INFO   Estimated description tokens: 90
+2026-01-03 15:02:21,235 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:02:21,235 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 15:02:21,279 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 15:02:21,281 INFO Agent Agent starting task
+2026-01-03 15:02:21,281 INFO   Estimated description tokens: 85
+2026-01-03 15:02:21,750 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 15:02:21,750 INFO Agent Agent starting task
+2026-01-03 15:02:21,750 INFO   Estimated description tokens: 85
+2026-01-03 15:02:22,021 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 15:02:22,021 INFO Agent Agent starting task
+2026-01-03 15:02:22,021 INFO   Estimated description tokens: 85
+2026-01-03 15:02:22,553 INFO   Agent Agent completed. Estimated output tokens: 147
+2026-01-03 15:02:22,553 INFO Agent Agent starting task
+2026-01-03 15:02:22,558 INFO   Estimated description tokens: 85
+2026-01-03 15:02:25,895 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:02:25,895 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 15:02:25,943 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 15:02:25,943 INFO Agent Agent starting task
+2026-01-03 15:02:25,945 INFO   Estimated description tokens: 90
+2026-01-03 15:02:30,408 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:02:30,408 INFO Agent Agent starting task
+2026-01-03 15:02:30,410 INFO   Estimated description tokens: 90
+2026-01-03 15:02:33,799 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 15:02:33,799 INFO Agent Agent starting task
+2026-01-03 15:02:33,799 INFO   Estimated description tokens: 90
+2026-01-03 15:02:38,315 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:02:38,315 INFO Agent Agent starting task
+2026-01-03 15:02:38,315 INFO   Estimated description tokens: 90
+2026-01-03 15:02:42,013 INFO   Agent Agent completed. Estimated output tokens: 76
+2026-01-03 15:02:42,023 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 15:02:42,070 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 15:02:42,070 INFO Agent Agent starting task
+2026-01-03 15:02:42,070 INFO   Estimated description tokens: 90
+2026-01-03 15:02:45,600 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 15:02:45,600 INFO Agent Agent starting task
+2026-01-03 15:02:45,600 INFO   Estimated description tokens: 90
+2026-01-03 15:02:50,208 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:02:50,208 INFO Agent Agent starting task
+2026-01-03 15:02:50,208 INFO   Estimated description tokens: 90
+2026-01-03 15:02:53,688 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:02:53,688 INFO Agent Agent starting task
+2026-01-03 15:02:53,688 INFO   Estimated description tokens: 90
+2026-01-03 15:02:57,275 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 15:02:57,281 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 15:37:28,926 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 15:37:28,927 INFO Agent Agent starting task
+2026-01-03 15:37:28,927 INFO   Estimated description tokens: 85
+2026-01-03 15:37:29,328 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:37:29,335 INFO Agent Agent starting task
+2026-01-03 15:37:29,335 INFO   Estimated description tokens: 85
+2026-01-03 15:37:29,627 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:37:29,627 INFO Agent Agent starting task
+2026-01-03 15:37:29,627 INFO   Estimated description tokens: 85
+2026-01-03 15:37:29,909 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:37:29,909 INFO Agent Agent starting task
+2026-01-03 15:37:29,909 INFO   Estimated description tokens: 85
+2026-01-03 15:37:30,361 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:37:30,365 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 15:37:30,402 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 15:37:30,402 INFO Agent Agent starting task
+2026-01-03 15:37:30,402 INFO   Estimated description tokens: 90
+2026-01-03 15:37:31,993 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:37:31,993 INFO Agent Agent starting task
+2026-01-03 15:37:31,993 INFO   Estimated description tokens: 90
+2026-01-03 15:37:32,398 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:37:32,398 INFO Agent Agent starting task
+2026-01-03 15:37:32,398 INFO   Estimated description tokens: 90
+2026-01-03 15:37:32,707 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:37:32,707 INFO Agent Agent starting task
+2026-01-03 15:37:32,707 INFO   Estimated description tokens: 90
+2026-01-03 15:37:34,343 INFO   Agent Agent completed. Estimated output tokens: 69
+2026-01-03 15:37:34,351 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 15:37:34,413 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 15:37:34,413 INFO Agent Agent starting task
+2026-01-03 15:37:34,413 INFO   Estimated description tokens: 90
+2026-01-03 15:37:35,718 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 15:37:35,718 INFO Agent Agent starting task
+2026-01-03 15:37:35,718 INFO   Estimated description tokens: 90
+2026-01-03 15:37:36,091 INFO   Agent Agent completed. Estimated output tokens: 60
+2026-01-03 15:37:36,091 INFO Agent Agent starting task
+2026-01-03 15:37:36,100 INFO   Estimated description tokens: 90
+2026-01-03 15:37:37,722 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:37:37,722 INFO Agent Agent starting task
+2026-01-03 15:37:37,722 INFO   Estimated description tokens: 90
+2026-01-03 15:37:41,211 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:37:41,211 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 15:37:41,249 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 15:37:41,249 INFO Agent Agent starting task
+2026-01-03 15:37:41,249 INFO   Estimated description tokens: 85
+2026-01-03 15:37:44,895 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 15:37:44,895 INFO Agent Agent starting task
+2026-01-03 15:37:44,895 INFO   Estimated description tokens: 85
+2026-01-03 15:37:49,390 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:37:49,390 INFO Agent Agent starting task
+2026-01-03 15:37:49,390 INFO   Estimated description tokens: 85
+2026-01-03 15:37:52,908 INFO   Agent Agent completed. Estimated output tokens: 134
+2026-01-03 15:37:52,910 INFO Agent Agent starting task
+2026-01-03 15:37:52,910 INFO   Estimated description tokens: 85
+2026-01-03 15:37:57,387 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:37:57,396 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 15:37:57,458 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 15:37:57,459 INFO Agent Agent starting task
+2026-01-03 15:37:57,459 INFO   Estimated description tokens: 90
+2026-01-03 15:38:01,078 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 15:38:01,078 INFO Agent Agent starting task
+2026-01-03 15:38:01,081 INFO   Estimated description tokens: 90
+2026-01-03 15:38:04,550 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:38:04,550 INFO Agent Agent starting task
+2026-01-03 15:38:04,550 INFO   Estimated description tokens: 90
+2026-01-03 15:38:08,961 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:38:08,961 INFO Agent Agent starting task
+2026-01-03 15:38:08,961 INFO   Estimated description tokens: 90
+2026-01-03 15:38:12,443 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:38:12,443 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 15:40:53,007 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 15:40:53,007 INFO Agent Agent starting task
+2026-01-03 15:40:53,007 INFO   Estimated description tokens: 85
+2026-01-03 15:40:54,634 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:40:54,634 INFO Agent Agent starting task
+2026-01-03 15:40:54,634 INFO   Estimated description tokens: 85
+2026-01-03 15:40:56,286 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:40:56,286 INFO Agent Agent starting task
+2026-01-03 15:40:56,286 INFO   Estimated description tokens: 85
+2026-01-03 15:40:56,787 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:40:56,787 INFO Agent Agent starting task
+2026-01-03 15:40:56,787 INFO   Estimated description tokens: 85
+2026-01-03 15:40:57,197 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:40:57,205 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 15:40:57,256 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 15:40:57,256 INFO Agent Agent starting task
+2026-01-03 15:40:57,257 INFO   Estimated description tokens: 90
+2026-01-03 15:40:57,677 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:40:57,677 INFO Agent Agent starting task
+2026-01-03 15:40:57,677 INFO   Estimated description tokens: 90
+2026-01-03 15:40:57,945 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:40:57,945 INFO Agent Agent starting task
+2026-01-03 15:40:57,945 INFO   Estimated description tokens: 90
+2026-01-03 15:41:01,715 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:41:01,715 INFO Agent Agent starting task
+2026-01-03 15:41:01,723 INFO   Estimated description tokens: 90
+2026-01-03 15:41:02,008 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:41:02,024 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 15:41:02,064 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 15:41:02,064 INFO Agent Agent starting task
+2026-01-03 15:41:02,064 INFO   Estimated description tokens: 90
+2026-01-03 15:41:02,836 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:41:02,836 INFO Agent Agent starting task
+2026-01-03 15:41:02,836 INFO   Estimated description tokens: 90
+2026-01-03 15:41:03,231 INFO   Agent Agent completed. Estimated output tokens: 60
+2026-01-03 15:41:03,231 INFO Agent Agent starting task
+2026-01-03 15:41:03,231 INFO   Estimated description tokens: 90
+2026-01-03 15:41:03,744 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:41:03,760 INFO Agent Agent starting task
+2026-01-03 15:41:03,760 INFO   Estimated description tokens: 90
+2026-01-03 15:41:05,291 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:41:05,291 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 15:41:05,367 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 15:41:05,367 INFO Agent Agent starting task
+2026-01-03 15:41:05,367 INFO   Estimated description tokens: 85
+2026-01-03 15:41:08,962 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 15:41:08,962 INFO Agent Agent starting task
+2026-01-03 15:41:08,962 INFO   Estimated description tokens: 85
+2026-01-03 15:41:13,348 INFO   Agent Agent completed. Estimated output tokens: 58
+2026-01-03 15:41:13,364 INFO Agent Agent starting task
+2026-01-03 15:41:13,364 INFO   Estimated description tokens: 85
+2026-01-03 15:41:16,895 INFO   Agent Agent completed. Estimated output tokens: 145
+2026-01-03 15:41:16,895 INFO Agent Agent starting task
+2026-01-03 15:41:16,895 INFO   Estimated description tokens: 85
+2026-01-03 15:41:20,448 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:41:20,448 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 15:41:20,533 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 15:41:20,533 INFO Agent Agent starting task
+2026-01-03 15:41:20,533 INFO   Estimated description tokens: 90
+2026-01-03 15:41:23,997 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:41:24,013 INFO Agent Agent starting task
+2026-01-03 15:41:24,013 INFO   Estimated description tokens: 90
+2026-01-03 15:41:28,654 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:41:28,654 INFO Agent Agent starting task
+2026-01-03 15:41:28,654 INFO   Estimated description tokens: 90
+2026-01-03 15:41:32,125 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:41:32,125 INFO Agent Agent starting task
+2026-01-03 15:41:32,125 INFO   Estimated description tokens: 90
+2026-01-03 15:41:35,577 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 15:41:35,592 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 15:46:48,576 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 15:46:48,576 INFO Agent Agent starting task
+2026-01-03 15:46:48,576 INFO   Estimated description tokens: 85
+2026-01-03 15:46:50,481 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:46:50,488 INFO Agent Agent starting task
+2026-01-03 15:46:50,488 INFO   Estimated description tokens: 85
+2026-01-03 15:46:51,918 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:46:51,918 INFO Agent Agent starting task
+2026-01-03 15:46:51,918 INFO   Estimated description tokens: 85
+2026-01-03 15:46:52,365 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 15:46:52,365 INFO Agent Agent starting task
+2026-01-03 15:46:52,365 INFO   Estimated description tokens: 85
+2026-01-03 15:46:52,736 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:46:52,747 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 15:46:52,789 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 15:46:52,789 INFO Agent Agent starting task
+2026-01-03 15:46:52,789 INFO   Estimated description tokens: 90
+2026-01-03 15:46:53,351 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:46:53,351 INFO Agent Agent starting task
+2026-01-03 15:46:53,351 INFO   Estimated description tokens: 90
+2026-01-03 15:46:53,688 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:46:53,698 INFO Agent Agent starting task
+2026-01-03 15:46:53,698 INFO   Estimated description tokens: 90
+2026-01-03 15:46:56,747 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:46:56,747 INFO Agent Agent starting task
+2026-01-03 15:46:56,747 INFO   Estimated description tokens: 90
+2026-01-03 15:46:57,237 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:46:57,244 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 15:46:57,280 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 15:46:57,280 INFO Agent Agent starting task
+2026-01-03 15:46:57,280 INFO   Estimated description tokens: 90
+2026-01-03 15:46:57,739 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:46:57,739 INFO Agent Agent starting task
+2026-01-03 15:46:57,739 INFO   Estimated description tokens: 90
+2026-01-03 15:46:58,058 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 15:46:58,058 INFO Agent Agent starting task
+2026-01-03 15:46:58,058 INFO   Estimated description tokens: 90
+2026-01-03 15:46:58,402 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 15:46:58,402 INFO Agent Agent starting task
+2026-01-03 15:46:58,407 INFO   Estimated description tokens: 90
+2026-01-03 15:47:00,917 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:47:00,924 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 15:47:00,977 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 15:47:00,977 INFO Agent Agent starting task
+2026-01-03 15:47:00,980 INFO   Estimated description tokens: 85
+2026-01-03 15:47:04,513 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 15:47:04,514 INFO Agent Agent starting task
+2026-01-03 15:47:04,514 INFO   Estimated description tokens: 85
+2026-01-03 15:47:09,116 INFO   Agent Agent completed. Estimated output tokens: 58
+2026-01-03 15:47:09,116 INFO Agent Agent starting task
+2026-01-03 15:47:09,121 INFO   Estimated description tokens: 85
+2026-01-03 15:47:12,694 INFO   Agent Agent completed. Estimated output tokens: 142
+2026-01-03 15:47:12,694 INFO Agent Agent starting task
+2026-01-03 15:47:12,694 INFO   Estimated description tokens: 85
+2026-01-03 15:47:16,284 INFO   Agent Agent completed. Estimated output tokens: 47
+2026-01-03 15:47:16,284 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 15:47:16,354 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 15:47:16,354 INFO Agent Agent starting task
+2026-01-03 15:47:16,354 INFO   Estimated description tokens: 90
+2026-01-03 15:47:19,893 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 15:47:19,893 INFO Agent Agent starting task
+2026-01-03 15:47:19,893 INFO   Estimated description tokens: 90
+2026-01-03 15:47:24,469 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:47:24,469 INFO Agent Agent starting task
+2026-01-03 15:47:24,469 INFO   Estimated description tokens: 90
+2026-01-03 15:47:27,961 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:47:27,961 INFO Agent Agent starting task
+2026-01-03 15:47:27,961 INFO   Estimated description tokens: 90
+2026-01-03 15:47:31,440 INFO   Agent Agent completed. Estimated output tokens: 77
+2026-01-03 15:47:31,447 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
+2026-01-03 15:48:37,085 INFO Starting Customer Intelligence for Apple with sources: ['https://www.google.com/search?q=Apple+reviews', 'https://www.trustpilot.com/review/apple.com', 'https://www.g2.com/products/apple/reviews']
+2026-01-03 15:48:37,085 INFO Agent Agent starting task
+2026-01-03 15:48:37,086 INFO   Estimated description tokens: 85
+2026-01-03 15:48:39,189 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:48:39,189 INFO Agent Agent starting task
+2026-01-03 15:48:39,189 INFO   Estimated description tokens: 85
+2026-01-03 15:48:39,536 INFO   Agent Agent completed. Estimated output tokens: 45
+2026-01-03 15:48:39,541 INFO Agent Agent starting task
+2026-01-03 15:48:39,541 INFO   Estimated description tokens: 85
+2026-01-03 15:48:40,150 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 15:48:40,150 INFO Agent Agent starting task
+2026-01-03 15:48:40,150 INFO   Estimated description tokens: 85
+2026-01-03 15:48:42,807 INFO   Agent Agent completed. Estimated output tokens: 70
+2026-01-03 15:48:42,807 INFO Completed Customer Intelligence for Apple. Agents run: ['Agent']
+2026-01-03 15:48:42,868 INFO Starting Customer Intelligence for Huawei with sources: ['https://www.google.com/search?q=Huawei+reviews', 'https://www.trustpilot.com/review/huawei.com', 'https://www.g2.com/products/huawei/reviews']
+2026-01-03 15:48:42,868 INFO Agent Agent starting task
+2026-01-03 15:48:42,868 INFO   Estimated description tokens: 90
+2026-01-03 15:48:46,599 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:48:46,605 INFO Agent Agent starting task
+2026-01-03 15:48:46,605 INFO   Estimated description tokens: 90
+2026-01-03 15:48:51,004 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:48:51,004 INFO Agent Agent starting task
+2026-01-03 15:48:51,004 INFO   Estimated description tokens: 90
+2026-01-03 15:48:54,792 INFO   Agent Agent completed. Estimated output tokens: 167
+2026-01-03 15:48:54,792 INFO Agent Agent starting task
+2026-01-03 15:48:54,792 INFO   Estimated description tokens: 90
+2026-01-03 15:48:58,380 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:48:58,386 INFO Completed Customer Intelligence for Huawei. Agents run: ['Agent']
+2026-01-03 15:48:58,434 INFO Starting Customer Intelligence for Xiaomi with sources: ['https://www.google.com/search?q=Xiaomi+reviews', 'https://www.trustpilot.com/review/xiaomi.com', 'https://www.g2.com/products/xiaomi/reviews']
+2026-01-03 15:48:58,434 INFO Agent Agent starting task
+2026-01-03 15:48:58,434 INFO   Estimated description tokens: 90
+2026-01-03 15:49:02,067 INFO   Agent Agent completed. Estimated output tokens: 50
+2026-01-03 15:49:02,067 INFO Agent Agent starting task
+2026-01-03 15:49:02,067 INFO   Estimated description tokens: 90
+2026-01-03 15:49:06,462 INFO   Agent Agent completed. Estimated output tokens: 51
+2026-01-03 15:49:06,462 INFO Agent Agent starting task
+2026-01-03 15:49:06,462 INFO   Estimated description tokens: 90
+2026-01-03 15:49:09,942 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:49:09,942 INFO Agent Agent starting task
+2026-01-03 15:49:09,947 INFO   Estimated description tokens: 90
+2026-01-03 15:49:13,386 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:49:13,386 INFO Completed Customer Intelligence for Xiaomi. Agents run: ['Agent']
+2026-01-03 15:49:13,433 INFO Starting Customer Intelligence for Google with sources: ['https://www.google.com/search?q=Google+reviews', 'https://www.trustpilot.com/review/google.com', 'https://www.g2.com/products/google/reviews']
+2026-01-03 15:49:13,433 INFO Agent Agent starting task
+2026-01-03 15:49:13,433 INFO   Estimated description tokens: 85
+2026-01-03 15:49:18,037 INFO   Agent Agent completed. Estimated output tokens: 43
+2026-01-03 15:49:18,037 INFO Agent Agent starting task
+2026-01-03 15:49:18,037 INFO   Estimated description tokens: 85
+2026-01-03 15:49:21,516 INFO   Agent Agent completed. Estimated output tokens: 53
+2026-01-03 15:49:21,516 INFO Agent Agent starting task
+2026-01-03 15:49:21,521 INFO   Estimated description tokens: 85
+2026-01-03 15:49:25,102 INFO   Agent Agent completed. Estimated output tokens: 138
+2026-01-03 15:49:25,102 INFO Agent Agent starting task
+2026-01-03 15:49:25,102 INFO   Estimated description tokens: 85
+2026-01-03 15:49:28,496 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:49:28,496 INFO Completed Customer Intelligence for Google. Agents run: ['Agent']
+2026-01-03 15:49:28,549 INFO Starting Customer Intelligence for OnePlus with sources: ['https://www.google.com/search?q=OnePlus+reviews', 'https://www.trustpilot.com/review/oneplus.com', 'https://www.g2.com/products/oneplus/reviews']
+2026-01-03 15:49:28,549 INFO Agent Agent starting task
+2026-01-03 15:49:28,554 INFO   Estimated description tokens: 90
+2026-01-03 15:49:33,089 INFO   Agent Agent completed. Estimated output tokens: 52
+2026-01-03 15:49:33,089 INFO Agent Agent starting task
+2026-01-03 15:49:33,089 INFO   Estimated description tokens: 90
+2026-01-03 15:49:36,570 INFO   Agent Agent completed. Estimated output tokens: 49
+2026-01-03 15:49:36,570 INFO Agent Agent starting task
+2026-01-03 15:49:36,570 INFO   Estimated description tokens: 90
+2026-01-03 15:49:41,082 INFO   Agent Agent completed. Estimated output tokens: 48
+2026-01-03 15:49:41,082 INFO Agent Agent starting task
+2026-01-03 15:49:41,082 INFO   Estimated description tokens: 90
+2026-01-03 15:49:44,560 INFO   Agent Agent completed. Estimated output tokens: 74
+2026-01-03 15:49:44,560 INFO Completed Customer Intelligence for OnePlus. Agents run: ['Agent']
